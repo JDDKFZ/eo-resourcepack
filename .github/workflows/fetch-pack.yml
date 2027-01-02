@@ -19,8 +19,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Download ExtractionOps resource pack
         run: |
-          curl -fsSL --retry 3 --max-time 180 -o ExtractionOps-Pack.zip 'https://filebin.net/eopack-jl20270101b/ExtractionOps-Pack.zip'
-          echo '708a068841cf9449ff220bddeee4ecec608ba1ea  ExtractionOps-Pack.zip' | sha1sum -c -
+          curl -fsSL --retry 3 --max-time 180 -o ExtractionOps-Pack.zip 'https://filebin.net/eopack-jl20270102a/ExtractionOps-Pack.zip'
+          echo 'a93df495fb796d2adbdd2c950544e0c4073f236d  ExtractionOps-Pack.zip' | sha1sum -c -
           ls -l ExtractionOps-Pack.zip
       - name: Commit pack
         run: |
